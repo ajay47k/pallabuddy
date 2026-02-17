@@ -1,0 +1,11 @@
+node_modules
+.pnpm-store
+.next
+.env
+.env.local
+__pycache__
+.pytest_cache
+.venv
+*.pyc
+coverage
+artifacts
